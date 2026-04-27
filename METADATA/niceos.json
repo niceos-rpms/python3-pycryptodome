@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-pycryptodome:python3-pycryptodome:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools",
+      "python3-tools"
+    ],
+    "Obsoletes": [
+      "python3-pycrypto"
+    ],
+    "Provides": [
+      "python3-pycrypto"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/pycryptodome@3.23.0",
+    "purl_rpm": "pkg:rpm/python3-pycryptodome@3.23.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "pycryptodome",
+      "version": "3.23.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "34f992e3e7e19ce1adb04dfd976b5cdd3d8d08d59f5d59f8dd56571652c266b6",
+  "metadata_format": 2,
+  "package_dir": "python3-pycryptodome",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-pycryptodome.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pycryptodome-3.23.0.tar.gz",
+        "gost12": "d8f7fec7dd99c76e3dd03cde8532224cef1755be980514af9be6bd198b126ae1",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pycryptodome-3.23.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/8e/a6/8452177684d5e906854776276ddd34eca30d1b1e15aa1ee9cefc289a33f5/pycryptodome-3.23.0.tar.gz",
+        "sha256": "447700a657182d60338bab09fdb27518f8856aecd80ae4c6bdddb67ff5da44ef",
+        "size": 4921276,
+        "token": "https://files.pythonhosted.org/packages/8e/a6/8452177684d5e906854776276ddd34eca30d1b1e15aa1ee9cefc289a33f5/pycryptodome-3.23.0.tar.gz",
+        "wanted": "pycryptodome-3.23.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.23.0-1",
+    "gost12": "2a8a6180679ae07db779349e75a91ea49fa176834c4111683d55809f7e3ad85e",
+    "license": "BSD-2-Clause AND CC0-1.0",
+    "name_tag": "python3-pycryptodome",
+    "preprocessed_sha256": "030dd2b506c82513630d3401786a2133f4540ce535a08d91829b928cf9b27030",
+    "release": "1",
+    "sha256": "f15ab4ac16c0b69e7e2bf8d8fd668967eb194e28f6daef341f9d57253e222bf2",
+    "summary": "A set of cryptographic primitives for Python",
+    "url": "http://www.pycryptodome.org/",
+    "version": "3.23.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "www.pycryptodome.org"
+    ]
+  }
+}

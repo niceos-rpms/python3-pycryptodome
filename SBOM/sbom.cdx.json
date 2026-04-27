@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.pycryptodome.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause AND CC0-1.0"
+          }
+        }
+      ],
+      "name": "python3-pycryptodome",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pycryptodome"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.23.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f15ab4ac16c0b69e7e2bf8d8fd668967eb194e28f6daef341f9d57253e222bf2"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "34f992e3e7e19ce1adb04dfd976b5cdd3d8d08d59f5d59f8dd56571652c266b6"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pycryptodome@3.23.0-1",
+      "type": "library",
+      "version": "3.23.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "447700a657182d60338bab09fdb27518f8856aecd80ae4c6bdddb67ff5da44ef"
+        }
+      ],
+      "name": "pycryptodome-3.23.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/8e/a6/8452177684d5e906854776276ddd34eca30d1b1e15aa1ee9cefc289a33f5/pycryptodome-3.23.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pycryptodome-3.23.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "pycryptodome",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-pycryptodome"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pycryptodome"
+        }
+      ],
+      "purl": "pkg:pypi/pycryptodome@3.23.0",
+      "type": "library",
+      "version": "3.23.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.pycryptodome.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause AND CC0-1.0"
+          }
+        }
+      ],
+      "name": "python3-pycryptodome",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pycryptodome"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.23.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f15ab4ac16c0b69e7e2bf8d8fd668967eb194e28f6daef341f9d57253e222bf2"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "34f992e3e7e19ce1adb04dfd976b5cdd3d8d08d59f5d59f8dd56571652c266b6"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pycryptodome@3.23.0-1",
+      "type": "library",
+      "version": "3.23.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
